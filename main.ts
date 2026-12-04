@@ -5,7 +5,7 @@ const inputDir = process.env.MAKEFUN_INPUT_DIR ?? "/input";
 const outputDir = "/output";
 
 const joke =
-  "You told Priya the standup could've been a Slack thread, but you scheduled it for 4:45 Friday so you'd have an excuse to leave early.";
+  "You told Priya the standup could've been a Slack thread — then you scheduled it for 4:45 Friday so you'd have an excuse to leave early, which is the most Slack thing you've ever done.";
 
 function main(): void {
   fs.mkdirSync(outputDir, { recursive: true });
